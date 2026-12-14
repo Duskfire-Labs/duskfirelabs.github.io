@@ -5,10 +5,10 @@
 #   /apps/<slug>/terms/    terms of use
 # Pick the slug once and keep it, because App Store Connect will point at these links.
 
-- slug: first-app
+- slug: gw2-planner
   # PLACEHOLDER: the app's name, one-line description and platforms.
-  name: First App
-  tagline: A one-line description of what the app does.
+  name: GW2 Planner
+  tagline: "A planner for Guild Wars 2 players. [TO CONFIRM: one line on what it helps you plan.]"
   platforms: iPhone
   # status: "Coming soon" until the app is live, then "Available".
   status: Coming soon

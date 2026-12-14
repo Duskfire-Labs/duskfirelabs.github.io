@@ -1,9 +1,9 @@
 ---
 layout: app
-app: first-app
-title: First App terms of use
+app: gw2-planner
+title: GW2 Planner terms of use
 doc: Terms of use
-permalink: /apps/first-app/terms/
+permalink: /apps/gw2-planner/terms/
 updated: 2026-12-14
 ---
 

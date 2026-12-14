@@ -1,9 +1,9 @@
 ---
 layout: app
-app: first-app
-title: First App privacy policy
+app: gw2-planner
+title: GW2 Planner privacy policy
 doc: Privacy policy
-permalink: /apps/first-app/privacy/
+permalink: /apps/gw2-planner/privacy/
 updated: 2026-12-14
 ---
 
