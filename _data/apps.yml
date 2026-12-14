@@ -6,10 +6,10 @@
 # Pick the slug once and keep it, because App Store Connect will point at these links.
 
 - slug: gw2-planner
-  # PLACEHOLDER: the app's name, one-line description and platforms.
   name: GW2 Planner
-  tagline: "A planner for Guild Wars 2 players. [TO CONFIRM: one line on what it helps you plan.]"
-  platforms: iPhone
+  tagline: An event timer and planner for Guild Wars 2.
+  # The app builds for all four; trim this to the devices you release on first.
+  platforms: iPhone, iPad, Mac and Apple Vision Pro
   # status: "Coming soon" until the app is live, then "Available".
   status: Coming soon
   # PLACEHOLDER: add the App Store link here once the app is live, for example

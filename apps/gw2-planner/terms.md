@@ -19,13 +19,17 @@ If you downloaded the app from the Apple App Store, your use of it is also gover
 
 You may use the app for your own personal, non-commercial use. Please don't misuse it, try to break or reverse engineer it, or use it to break the law.
 
-## Purchases and subscriptions
+## Event times
 
-[TO CONFIRM: describe any in-app purchases or subscriptions, or delete this section.] Apple handles payments, renewals, cancellations and refunds under its own terms.
+Event times come from the community-run Guild Wars 2 Wiki and from the copy of that schedule built into the app. They can be out of date or wrong, and events in the game can change without notice.
 
-## Your content
+## Share codes
 
-[TO CONFIRM: if the app lets people create or upload content, say who owns it and how it may be used. Otherwise delete this section.]
+You can share runs and themes as text codes. You're responsible for what you share and where you share it.
+
+## Guild Wars 2
+
+The app is an independent fan tool. It is not made, endorsed or supported by ArenaNet or NCsoft, and Guild Wars 2 and related names and images are trademarks of their owners.
 
 ## Changes and availability
 

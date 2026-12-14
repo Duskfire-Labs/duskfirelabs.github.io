@@ -9,35 +9,43 @@ updated: 2026-12-14
 
 {% assign app = site.data.apps | where: 'slug', page.app | first %}
 
-This policy explains what information {{ app.name }} (the "app") collects, how it's used, and the choices you have. The app is made by {{ site.legal_name }} ("we", "us").
+{{ app.name }} (the "app") is made by {{ site.legal_name }} ("we", "us"). This policy explains what happens to your information when you use it.
 
-## Information the app collects
+## The short version
 
-[TO CONFIRM: list exactly what the app collects, or say that it collects nothing. Keep this section in step with the App Privacy answers you give in App Store Connect. Delete the examples that don't apply.]
+We don't collect any information from the app. It has no accounts, no analytics, no advertising and no tracking, and it doesn't send your information to us or to any other company. Your plans stay on your devices and in your own iCloud account.
 
-- **Information you enter:** [for example, notes or settings you create in the app]. This stays on your device unless the app says otherwise.
-- **Purchases:** if the app offers in-app purchases, Apple processes the payment. We receive a record that a purchase was made, not your payment details.
-- **Diagnostics:** [for example, crash reports you choose to share through Apple].
+## What stays on your device
 
-## How we use information
+The app saves your runs, reminders, settings, color themes and chosen app icon on your device. The app's widgets and Live Activities read the same information on your device so they can show what's next.
 
-We use information only to run the app, provide the features you ask for, answer support requests and fix problems. We don't sell your information, and we don't use it for advertising.
+## iCloud sync
 
-## Third-party services
+If you're signed in to iCloud, the app keeps your runs, settings and themes in step across your devices using Apple's iCloud key-value storage. That information is stored in your own iCloud account, under Apple's privacy policy, and we can't see it. You can turn off iCloud for the app in your device's iCloud settings.
 
-[TO CONFIRM: name any services the app relies on, such as iCloud, Sign in with Apple or an analytics tool, or write "The app does not use third-party services that receive your information."]
+## Downloading the event schedule
 
-## Storage and retention
+The app comes with a copy of the event schedule. When you choose to download the latest schedule, the app requests it from the Guild Wars 2 Wiki. As with any website, the wiki's servers receive your IP address and basic device details with that request, under the wiki's own privacy policy. The app sends nothing else to the wiki. Links to wiki pages open in your browser.
 
-[TO CONFIRM: where data is stored (on device, in your iCloud account, or on our servers) and how long it is kept.]
+## Notifications and alarms
 
-## Your choices
+Alerts are scheduled on your device using your device's notification and alarm features. The app asks for your permission first, and you can change it at any time in Settings.
 
-You can delete the app's data by deleting the app from your device. [TO CONFIRM: add any in-app way to delete data or an account.] To ask about or delete information we hold about you, email [{{ site.privacy_email }}](mailto:{{ site.privacy_email }}).
+## Siri and Shortcuts
+
+If you use the app with Siri or Shortcuts, Apple handles your requests under its own privacy policy. The app only answers them with information already on your device.
+
+## Share codes
+
+When you share a run or a theme, the app creates a text code that holds only that run or theme. You choose where to send it, and anyone who receives it can read it.
+
+## Deleting your information
+
+Deleting the app removes its information from that device. To remove the copy synced through iCloud, turn off iCloud for the app or delete it from all your devices. [TO CONFIRM: check how iCloud key-value data for the app is removed, and adjust this step if needed.]
 
 ## Children
 
-The app is not directed at children under 13, and we don't knowingly collect personal information from them.
+The app doesn't collect personal information from anyone, including children.
 
 ## Changes
 
