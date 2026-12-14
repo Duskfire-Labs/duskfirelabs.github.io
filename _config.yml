@@ -1,0 +1,26 @@
+# Site settings for the Duskfire Labs website.
+# Everything in this repository is public. Only put public company information here.
+
+title: Duskfire Labs
+legal_name: Duskfire Labs LLC
+# PLACEHOLDER: one short line about the company, shown on the home page and in search results.
+description: Duskfire Labs is an independent studio making apps for iPhone.
+domain: duskfirelabs.com
+
+# PLACEHOLDER: these addresses only work once Google Workspace email is set up on duskfirelabs.com.
+support_email: support@duskfirelabs.com
+privacy_email: privacy@duskfirelabs.com
+
+# Date the website privacy policy took effect. Update it whenever that policy changes.
+site_privacy_updated: 2026-12-14
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - README.md
+  - _app-template
+  - Gemfile
+  - Gemfile.lock
+  - vendor

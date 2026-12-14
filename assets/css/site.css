@@ -1,0 +1,135 @@
+/* Duskfire Labs website. Colors come from the brand guide. */
+
+:root {
+  --bg: #FFFFFF;
+  --surface: #F7F2FC;
+  --text: #24123A;
+  --muted: #5B4A70;
+  --heading: #4A0670;
+  --primary: #6A0B96;
+  --accent: #8B2FD9;
+  --border: #E6DAF3;
+  --on-primary: #FFFFFF;
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1E1033;
+    --surface: #2A1845;
+    --text: #EDE4F8;
+    --muted: #C4B5FD;
+    --heading: #FFFFFF;
+    --primary: #C084FC;
+    --accent: #C4B5FD;
+    --border: #3B2660;
+    --on-primary: #1E1033;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main { flex: 1; }
+
+.wrap {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+a { color: var(--primary); text-underline-offset: 0.15em; }
+a:hover { color: var(--accent); }
+a:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+h1, h2, h3 { color: var(--heading); line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin: 0 0 0.5rem; }
+h2 { font-size: 1.5rem; margin: 2.25rem 0 0.75rem; }
+h3 { font-size: 1.2rem; margin: 0 0 0.35rem; }
+h3 a { color: inherit; text-decoration: none; }
+h3 a:hover { color: var(--primary); }
+
+.skip-link {
+  position: absolute; left: -999px; top: 0;
+  background: var(--primary); color: var(--on-primary); padding: 0.5rem 1rem;
+}
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 10; }
+
+/* Header and footer */
+.site-header { border-bottom: 1px solid var(--border); }
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; padding-top: 0.75rem; padding-bottom: 0.75rem;
+}
+.brand img { display: block; height: 56px; width: auto; }
+.site-nav { display: flex; gap: 1.25rem; }
+.site-nav a { color: var(--text); text-decoration: none; font-weight: 600; }
+.site-nav a:hover { color: var(--primary); }
+
+.site-footer { border-top: 1px solid var(--border); margin-top: 4rem; color: var(--muted); font-size: 0.9375rem; }
+.footer-inner {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.75rem; padding-top: 1.5rem; padding-bottom: 1.5rem;
+}
+.footer-inner p { margin: 0; }
+.footer-inner nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.footer-inner a { color: var(--muted); }
+
+/* Home */
+.hero { text-align: center; padding: 4rem 0 2rem; }
+.hero-icon { width: 120px; height: 120px; margin-bottom: 1rem; }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 40rem; margin: 0 auto 1.5rem; }
+.section { padding-top: 1rem; }
+.section.first { padding-top: 3rem; }
+.section.first .lead { margin-left: 0; }
+
+.button {
+  display: inline-block; background: var(--primary); color: var(--on-primary);
+  padding: 0.7rem 1.4rem; border-radius: 999px; font-weight: 600; text-decoration: none;
+}
+.button:hover { background: var(--accent); color: var(--on-primary); }
+
+.app-grid {
+  list-style: none; padding: 0; margin: 1rem 0 0;
+  display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+.app-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.25rem 1.25rem 1rem; }
+.app-card p { margin: 0 0 0.75rem; }
+.card-links { display: flex; gap: 1rem; font-size: 0.9375rem; }
+
+.eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.75rem; font-weight: 600; color: var(--accent); margin: 0 0 0.35rem; }
+
+/* Long-form pages: policies, terms, support */
+.prose { max-width: 44rem; padding-top: 2.5rem; }
+.prose .lead { margin-left: 0; }
+.prose ul { padding-left: 1.25rem; }
+.prose li { margin-bottom: 0.35rem; }
+.meta { color: var(--muted); font-size: 0.9375rem; margin-top: 0; }
+
+.crumbs { padding-top: 1.5rem; font-size: 0.9375rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.crumbs a { color: var(--muted); }
+
+.app-links {
+  display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 3rem;
+  padding-top: 1.25rem; border-top: 1px solid var(--border); font-weight: 600;
+}
+
+@media (max-width: 520px) {
+  .brand img { height: 44px; }
+  .site-nav { gap: 1rem; }
+  .hero { padding-top: 2.5rem; }
+}
