@@ -30,7 +30,7 @@ Source for the Duskfire Labs company website, published with GitHub Pages. It's 
 
 ## Before going live
 
-Search the site for `[TO CONFIRM` and `PLACEHOLDER` and fill in each one. The privacy policies and terms are general drafts, not legal advice, so check them against how each app really works.
+Search the site for `PLACEHOLDER` and fill in each one. The privacy policies and terms are general drafts, not legal advice, so check them against how each app really works.
 
 ## Turning on GitHub Pages
 

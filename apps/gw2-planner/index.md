@@ -21,7 +21,7 @@ Event times come from the [Guild Wars 2 Wiki](https://wiki.guildwars2.com/wiki/E
 
 ## About Guild Wars 2
 
-GW2 Planner is an independent app made by {{ site.legal_name }}. It is not made, endorsed or supported by ArenaNet or NCsoft. Guild Wars 2 and related names and images are trademarks of their owners. [TO CONFIRM: check this wording against ArenaNet's current terms for fan sites and third-party tools.]
+GW2 Planner is an independent app made by {{ site.legal_name }}. It is not made, endorsed or supported by ArenaNet or NCsoft. Guild Wars 2 and related names and images are trademarks of their owners.
 
 ## Help
 

@@ -41,7 +41,7 @@ When you share a run or a theme, the app creates a text code that holds only tha
 
 ## Deleting your information
 
-Deleting the app removes its information from that device. To remove the copy synced through iCloud, turn off iCloud for the app or delete it from all your devices. [TO CONFIRM: check how iCloud key-value data for the app is removed, and adjust this step if needed.]
+Deleting the app removes its information from that device. To remove the copy synced through iCloud, turn off iCloud for the app or delete it from all your devices.
 
 ## Children
 
