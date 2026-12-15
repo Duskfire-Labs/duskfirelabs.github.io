@@ -15,18 +15,27 @@ Source for the Duskfire Labs company website, published with GitHub Pages. It's 
 | `apps/<slug>/index.md` | One app's page | `/apps/<slug>/` |
 | `apps/<slug>/privacy.md` | That app's privacy policy | `/apps/<slug>/privacy/` |
 | `apps/<slug>/terms.md` | That app's terms of use | `/apps/<slug>/terms/` |
-| `_data/apps.yml` | Name, tagline, status and store link for each app | |
+| `_data/apps.yml` | Name, tagline, headline, status, store link, icon and screenshots for each app | |
 | `_config.yml` | Company name, description and contact emails | |
 | `_app-template/` | Starting files for a new app (not published) | |
 | `assets/img/` | Logos from the brand guide | |
+| `assets/apps/<slug>/` | That app's icon and screenshots (sizes in the README there) | |
+| `assets/fonts/` | Inter, served from this site so no outside font service sees visitors | |
+| `assets/css/site.css` | All styles, following the brand guide's Website section | |
+| `_includes/` | Shared pieces: header, footer, app cards, phone frame | |
 
 ## Adding an app
 
 1. Pick a short slug, such as `night-notes`. It becomes part of the app's links, so keep it once you've given it to App Store Connect.
 2. Copy `_app-template/` to `apps/<slug>/` and replace `APP-SLUG` and `APP NAME` in all three files.
-3. Add an entry for the app to `_data/apps.yml`.
-4. Fill in every `[TO CONFIRM: ...]` in the app's privacy policy and terms.
-5. In App Store Connect, use `https://duskfirelabs.com/apps/<slug>/privacy/` as the Privacy Policy URL and `https://duskfirelabs.com/support/` as the Support URL.
+3. Add an entry for the app to `_data/apps.yml`, and its features to the front of `apps/<slug>/index.md`.
+4. Put its icon and screenshots in `assets/apps/<slug>/` and list them in `_data/apps.yml`. Until then the site shows a branded placeholder.
+5. Fill in every `[TO CONFIRM: ...]` in the app's privacy policy and terms.
+6. In App Store Connect, use `https://duskfirelabs.com/apps/<slug>/privacy/` as the Privacy Policy URL and `https://duskfirelabs.com/support/` as the Support URL.
+
+## Design
+
+The look follows the brand guide's Website section: dark "dusk" bands for the big moments, light pages for reading, Inter for all text, and phone frames for screenshots. Set `featured: true` on the app that should fill the spotlight on the home page.
 
 ## Before going live
 

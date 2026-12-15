@@ -19,7 +19,7 @@ body_class: home
 {% assign featured = site.data.apps | where: 'featured', true | first %}
 {% if featured %}
 {% assign fbase = '/apps/' | append: featured.slug | append: '/' %}
-<section class="band spotlight">
+<section class="band band-soft spotlight">
   <div class="wrap spotlight-inner">
     <div class="spotlight-copy reveal">
       {% include app-icon.html app=featured size=88 %}
@@ -43,12 +43,14 @@ body_class: home
 </section>
 {% endif %}
 
+{% if site.data.apps.size > 1 %}
 <section class="band band-soft">
   <div class="wrap">
     <h2 class="section-title reveal">Our apps</h2>
     {% include app-grid.html %}
   </div>
 </section>
+{% endif %}
 
 <section class="band">
   <div class="wrap">
