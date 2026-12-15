@@ -1,0 +1,17 @@
+# One entry per app. The order here is the order on the home page.
+# slug must match the folder name under apps/, and it becomes part of the app's links:
+#   /apps/<slug>/          app page
+#   /apps/<slug>/privacy/  privacy policy (the link to give Apple)
+#   /apps/<slug>/terms/    terms of use
+# Pick the slug once and keep it, because App Store Connect will point at these links.
+
+- slug: gw2-planner
+  name: GW2 Planner
+  tagline: An event timer and planner for Guild Wars 2.
+  # The app builds for all four; trim this to the devices you release on first.
+  platforms: iPhone, iPad, Mac and Apple Vision Pro
+  # status: "Coming soon" until the app is live, then "Available".
+  status: Coming soon
+  # PLACEHOLDER: add the App Store link here once the app is live, for example
+  # app_store_url: https://apps.apple.com/app/id0000000000
+  app_store_url:

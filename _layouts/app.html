@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{% assign app = site.data.apps | where: 'slug', page.app | first %}
+{% assign base = '/apps/' | append: app.slug | append: '/' %}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="{{ '/apps/' | relative_url }}">Apps</a>
+  <span aria-hidden="true">/</span>
+  {% if page.doc %}<a href="{{ base | relative_url }}">{{ app.name }}</a><span aria-hidden="true">/</span><span>{{ page.doc }}</span>{% else %}<span>{{ app.name }}</span>{% endif %}
+</nav>
+<article class="prose">
+  {% if page.doc %}
+    <p class="eyebrow">{{ app.name }}</p>
+    <h1>{{ page.doc }}</h1>
+    {% if page.updated %}<p class="meta">Last updated {{ page.updated | date: '%B %-d, %Y' }}</p>{% endif %}
+  {% else %}
+    <p class="eyebrow">{{ app.platforms }} &middot; {{ app.status }}</p>
+    <h1>{{ app.name }}</h1>
+    <p class="lead">{{ app.tagline }}</p>
+    {% if app.app_store_url %}<p><a class="button" href="{{ app.app_store_url }}">View on the App Store</a></p>{% endif %}
+  {% endif %}
+  {{ content }}
+  <nav class="app-links" aria-label="{{ app.name }} links">
+    <a href="{{ base | relative_url }}">About</a>
+    <a href="{{ base | append: 'privacy/' | relative_url }}">Privacy policy</a>
+    <a href="{{ base | append: 'terms/' | relative_url }}">Terms of use</a>
+    <a href="{{ '/support/' | relative_url }}">Support</a>
+  </nav>
+</article>

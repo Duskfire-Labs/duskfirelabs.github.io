@@ -1,0 +1,14 @@
+<ul class="app-grid">
+  {% for app in site.data.apps %}
+  {% assign base = '/apps/' | append: app.slug | append: '/' %}
+  <li class="app-card">
+    <p class="eyebrow">{{ app.platforms }} &middot; {{ app.status }}</p>
+    <h3><a href="{{ base | relative_url }}">{{ app.name }}</a></h3>
+    <p>{{ app.tagline }}</p>
+    <p class="card-links">
+      <a href="{{ base | append: 'privacy/' | relative_url }}">Privacy</a>
+      <a href="{{ base | append: 'terms/' | relative_url }}">Terms</a>
+    </p>
+  </li>
+  {% endfor %}
+</ul>
