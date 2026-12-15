@@ -3,27 +3,69 @@ layout: default
 ---
 {% assign app = site.data.apps | where: 'slug', page.app | first %}
 {% assign base = '/apps/' | append: app.slug | append: '/' %}
-<nav class="crumbs" aria-label="Breadcrumb">
-  <a href="{{ '/apps/' | relative_url }}">Apps</a>
-  <span aria-hidden="true">/</span>
-  {% if page.doc %}<a href="{{ base | relative_url }}">{{ app.name }}</a><span aria-hidden="true">/</span><span>{{ page.doc }}</span>{% else %}<span>{{ app.name }}</span>{% endif %}
-</nav>
-<article class="prose">
-  {% if page.doc %}
+{% if page.doc %}
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="{{ '/apps/' | relative_url }}">Apps</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ base | relative_url }}">{{ app.name }}</a><span aria-hidden="true">/</span><span>{{ page.doc }}</span>
+  </nav>
+  <article class="prose">
     <p class="eyebrow">{{ app.name }}</p>
     <h1>{{ page.doc }}</h1>
     {% if page.updated %}<p class="meta">Last updated {{ page.updated | date: '%B %-d, %Y' }}</p>{% endif %}
-  {% else %}
-    <p class="eyebrow">{{ app.platforms }} &middot; {{ app.status }}</p>
-    <h1>{{ app.name }}</h1>
-    <p class="lead">{{ app.tagline }}</p>
-    {% if app.app_store_url %}<p><a class="button" href="{{ app.app_store_url }}">View on the App Store</a></p>{% endif %}
-  {% endif %}
-  {{ content }}
-  <nav class="app-links" aria-label="{{ app.name }} links">
-    <a href="{{ base | relative_url }}">About</a>
-    <a href="{{ base | append: 'privacy/' | relative_url }}">Privacy policy</a>
-    <a href="{{ base | append: 'terms/' | relative_url }}">Terms of use</a>
-    <a href="{{ '/support/' | relative_url }}">Support</a>
-  </nav>
-</article>
+    {{ content }}
+    {% include app-links.html app=app %}
+  </article>
+</div>
+{% else %}
+<section class="band band-dusk product-hero">
+  <div class="wrap product-hero-inner">
+    <div class="product-copy">
+      {% include app-icon.html app=app size=112 class="app-icon-lg" %}
+      <p class="eyebrow">{{ app.name }}</p>
+      <h1 class="display">{{ app.headline | default: app.name }}</h1>
+      <p class="lead">{{ app.tagline }}</p>
+      <div class="actions">
+        {% include store-button.html app=app %}
+        <a class="button button-ghost" href="#features">See what it does</a>
+      </div>
+      <p class="platforms">{{ app.platforms }}</p>
+    </div>
+    {% assign first_shot = app.screenshots | first %}{% include device.html app=app shot=first_shot class="device-hero" %}
+  </div>
+</section>
+
+{% if app.screenshots.size > 1 %}
+<section class="band gallery-band" aria-label="{{ app.name }} screenshots">
+  <div class="gallery">
+    {% for shot in app.screenshots %}{% include device.html app=app shot=shot class="device-sm" %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if page.features %}
+<section class="band" id="features">
+  <div class="wrap">
+    <h2 class="section-title reveal">{{ page.features_title | default: 'What it does' }}</h2>
+    <ul class="feature-grid">
+      {% for f in page.features %}
+      <li class="feature reveal">
+        <h3>{{ f.title }}</h3>
+        <p>{{ f.text }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+<section class="band band-soft">
+  <div class="wrap">
+    <article class="prose prose-flush">
+      {{ content }}
+      {% include app-links.html app=app %}
+    </article>
+  </div>
+</section>
+{% endif %}

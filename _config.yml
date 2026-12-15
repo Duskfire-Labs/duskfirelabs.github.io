@@ -5,6 +5,8 @@ title: Duskfire Labs
 legal_name: Duskfire Labs LLC
 # PLACEHOLDER: one short line about the company, shown on the home page and in search results.
 description: Duskfire Labs is an independent studio making apps for iPhone.
+# PLACEHOLDER: the big line at the top of the home page.
+headline: Small apps, made with care.
 domain: duskfirelabs.com
 
 # PLACEHOLDER: these addresses only work once Google Workspace email is set up on duskfirelabs.com.
@@ -20,6 +22,7 @@ kramdown:
 
 exclude:
   - README.md
+  - "**/README.md"
   - _app-template
   - Gemfile
   - Gemfile.lock

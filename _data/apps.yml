@@ -4,6 +4,8 @@
 #   /apps/<slug>/privacy/  privacy policy (the link to give Apple)
 #   /apps/<slug>/terms/    terms of use
 # Pick the slug once and keep it, because App Store Connect will point at these links.
+#
+# Images for an app go in assets/apps/<slug>/ (see the README there for sizes).
 
 - slug: gw2-planner
   name: GW2 Planner
@@ -15,3 +17,20 @@
   # PLACEHOLDER: add the App Store link here once the app is live, for example
   # app_store_url: https://apps.apple.com/app/id0000000000
   app_store_url:
+  # Shows this app in the big spotlight on the home page. Set it on one app at a time.
+  featured: true
+  # A big one-line pitch for the spotlight and the top of the app page.
+  headline: Never miss the meta.
+  # Three short points for the home page spotlight.
+  highlights:
+    - The day's events on one timeline, in your time zone.
+    - Alerts and alarms before the events you care about.
+    - Widgets, Live Activities and Siri when you're away from the game.
+  # PLACEHOLDER: the app icon, a 1024 x 1024 PNG with square corners
+  # (the site rounds them), for example /assets/apps/gw2-planner/icon.png
+  icon:
+  # PLACEHOLDER: iPhone screenshots in portrait, in the order to show them.
+  # The first one also appears in the home page spotlight.
+  screenshots: []
+  #  - src: /assets/apps/gw2-planner/screen-1.png
+  #    alt: The event timeline showing today's events

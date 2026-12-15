@@ -1,0 +1,5 @@
+{% if include.app.app_store_url %}
+<a class="button" href="{{ include.app.app_store_url }}">View on the App Store</a>
+{% else %}
+<span class="pill">{{ include.app.status }}</span>
+{% endif %}

@@ -1,22 +1,77 @@
 ---
 layout: default
+dark_header: true
+body_class: home
 ---
-<section class="hero">
-  <picture>
-    <source srcset="{{ '/assets/img/icon-dark.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
-    <img class="hero-icon" src="{{ '/assets/img/icon-light.svg' | relative_url }}" alt="" width="120" height="120">
-  </picture>
-  <h1>{{ site.title }}</h1>
-  <p class="lead">{{ site.description }}</p>
-  <p><a class="button" href="{{ '/apps/' | relative_url }}">See our apps</a></p>
+<section class="band band-dusk home-hero">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap home-hero-inner">
+    <img class="hero-mark" src="{{ '/assets/img/icon-dark.svg' | relative_url }}" alt="" width="132" height="132">
+    <h1 class="display">{{ site.headline }}</h1>
+    <p class="lead">{{ site.description }}</p>
+    <div class="actions">
+      <a class="button" href="{{ '/apps/' | relative_url }}">Explore our apps</a>
+      <a class="button button-ghost" href="{{ '/support/' | relative_url }}">Get support</a>
+    </div>
+  </div>
 </section>
 
-<section class="section">
-  <h2>Our apps</h2>
-  {% include app-grid.html %}
+{% assign featured = site.data.apps | where: 'featured', true | first %}
+{% if featured %}
+{% assign fbase = '/apps/' | append: featured.slug | append: '/' %}
+<section class="band spotlight">
+  <div class="wrap spotlight-inner">
+    <div class="spotlight-copy reveal">
+      {% include app-icon.html app=featured size=88 %}
+      <p class="eyebrow">{{ featured.name }} &middot; {{ featured.status }}</p>
+      <h2 class="display-2">{{ featured.headline | default: featured.name }}</h2>
+      <p class="lead">{{ featured.tagline }}</p>
+      {% if featured.highlights %}
+      <ul class="checks">
+        {% for h in featured.highlights %}<li>{{ h }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+      <div class="actions">
+        <a class="button" href="{{ fbase | relative_url }}">Learn more</a>
+        {% if featured.app_store_url %}<a class="button button-ghost" href="{{ featured.app_store_url }}">App Store</a>{% endif %}
+      </div>
+    </div>
+    <div class="spotlight-art reveal">
+      {% assign first_shot = featured.screenshots | first %}{% include device.html app=featured shot=first_shot %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="band band-soft">
+  <div class="wrap">
+    <h2 class="section-title reveal">Our apps</h2>
+    {% include app-grid.html %}
+  </div>
 </section>
 
-<section class="section">
-  <h2>Get in touch</h2>
-  <p>Questions, feedback or support requests are welcome at <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>. For help with a specific app, see the <a href="{{ '/support/' | relative_url }}">support page</a>.</p>
+<section class="band">
+  <div class="wrap">
+    <ul class="values">
+      <li class="reveal">
+        <h3>Made for Apple devices</h3>
+        <p>Built with Apple's own tools, so our apps feel at home on iPhone, iPad and Mac.</p>
+      </li>
+      <li class="reveal">
+        <h3>Respect for your privacy</h3>
+        <p>This website uses no cookies or analytics, and each app's privacy policy says plainly what it does with your information.</p>
+      </li>
+      <li class="reveal">
+        <h3>Real people answer</h3>
+        <p>Email us and you'll hear back from the people who make the apps.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="band band-dusk cta">
+  <div class="wrap cta-inner reveal">
+    <h2 class="display-2">Questions or ideas?</h2>
+    <p class="lead">We'd love to hear from you at <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>.</p>
+  </div>
 </section>

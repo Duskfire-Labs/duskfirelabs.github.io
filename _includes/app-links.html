@@ -1,0 +1,7 @@
+{% assign base = '/apps/' | append: include.app.slug | append: '/' %}
+<nav class="app-links" aria-label="{{ include.app.name }} links">
+  <a href="{{ base | relative_url }}">About</a>
+  <a href="{{ base | append: 'privacy/' | relative_url }}">Privacy policy</a>
+  <a href="{{ base | append: 'terms/' | relative_url }}">Terms of use</a>
+  <a href="{{ '/support/' | relative_url }}">Support</a>
+</nav>

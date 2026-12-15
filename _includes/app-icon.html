@@ -1,0 +1,6 @@
+{% comment %}The app's icon, or a branded tile with its first letter until the icon is added.{% endcomment %}
+{% if include.app.icon %}
+<img class="app-icon {{ include.class }}" src="{{ include.app.icon | relative_url }}" alt="" width="{{ include.size | default: 96 }}" height="{{ include.size | default: 96 }}">
+{% else %}
+<span class="app-icon app-icon-blank {{ include.class }}" aria-hidden="true">{{ include.app.name | slice: 0 }}</span>
+{% endif %}

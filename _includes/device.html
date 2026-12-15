@@ -1,0 +1,13 @@
+{% comment %}An iPhone-shaped frame around a screenshot, or an empty branded screen until one is added.{% endcomment %}
+<figure class="device {{ include.class }}">
+  <div class="device-screen">
+    {% if include.shot %}
+    <img src="{{ include.shot.src | relative_url }}" alt="{{ include.shot.alt }}" loading="lazy" width="1320" height="2868">
+    {% else %}
+    <div class="device-empty">
+      {% include app-icon.html app=include.app size=88 %}
+      <span>{{ include.app.name }}</span>
+    </div>
+    {% endif %}
+  </div>
+</figure>
